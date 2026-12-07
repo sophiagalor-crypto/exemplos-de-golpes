@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detector de Golpes Digitais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container-topo">
+            <span class="tag-seguranca">🛡️ Segurança Digital na Prática</span>
+            <h1>Análise de Mensagens Suspeitas</h1>
+            <p>Aprenda a identificar sinais de alerta e proteger seus dados contra golpes virtuais.</p>
+            
+            <!-- Controles de Leitura em Voz Alta (TTS) -->
+            <div class="tts-barra" role="region" aria-label="Controles de leitura em voz alta">
+                <button id="btn-ler" type="button">🔊 Ouvir Orientações</button>
+                <button id="btn-pausar" type="button" disabled>⏸️ Pausar</button>
+                <button id="btn-parar" type="button" disabled>⏹️ Parar</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="intro-box">
+            <h2>Por que analisar antes de clicar?</h2>
+            <p>
+                Golpistas usam engenharia social para criar medo ou curiosidade, induzindo você a clicar em links falsos (phishing). Observe os exemplos reais simulados abaixo e confira os elementos que entregam a fraude.
+            </p>
+        </section>
+
+        <!-- Grade com os Exemplos de Golpes -->
+        <div class="grade-exemplos">
+            
+            <!-- Card 1 -->
+            <article class="card-golpe">
+                <div class="card-topo">
+                    <span class="badge-tipo">SMS Bancário</span>
+                    <h3>Falso Bloqueio de Conta</h3>
+                </div>
+
+                <div class="simulador-celular" role="region" aria-label="Simulação de mensagem SMS falsa">
+                    <div class="celular-header">
+                        <strong>+55 (11) 98842-1099</strong>
+                        <span>Hoje, 14:32</span>
+                    </div>
+                    <p class="celular-texto">
+                        "AVISO BANCO: Compra de R$ 1.890,00 aprovada no seu cartao. Nao reconhece? Cancele AGORA em <span class="link-suspeito">http://central-seguranca-cliente.com/pix</span> ou sua conta sera bloqueada."
+                    </p>
+                </div>
+
+                <div class="lista-alertas">
+                    <h4>🚩 Sinais de Alerta:</h4>
+                    <ul>
+                        <li><strong>Urgência extrema:</strong> Palavras como "AGORA" e ameaça de bloqueio forçam você a agir no impulso.</li>
+                        <li><strong>Link genérico:</strong> O endereço não tem o nome oficial do banco e usa HTTP (sem cadeado de segurança).</li>
+                        <li><strong>Número comum:</strong> Bancos usam canais verificados, nunca números de celular comuns.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card-golpe">
+                <div class="card-topo">
+                    <span class="badge-tipo">WhatsApp</span>
+                    <h3>Falsa Taxa de Entrega</h3>
+                </div>
+
+                <div class="simulador-celular" role="region" aria-label="Simulação de mensagem de WhatsApp falsa">
+                    <div class="celular-header">
+                        <strong>Suporte Logística BR</strong>
+                        <span>Online</span>
+                    </div>
+                    <p class="celular-texto">
+                        "Ola! Sua encomenda foi retida na fiscalizacao. Para liberar o envio hoje, pague a taxa de R$ 38,90 pelo link oficial: <span class="link-suspeito">https://rastreio-pacote-urgente.net/pagar</span>"
+                    </p>
+                </div>
+
+                <div class="lista-alertas">
+                    <h4>🚩 Sinais de Alerta:</h4>
+                    <ul>
+                        <li><strong>Cobrança via link direto:</strong> Transportadoras não cobram taxas extras por mensagem privada.</li>
+                        <li><strong>Erros de escrita:</strong> Falta de acentos ("Ola", "fiscalizacao") indica disparo automático de fraude.</li>
+                        <li><strong>Sem identificação:</strong> A mensagem não cita seu nome nem o código de rastreio do pedido.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Checklist Rápido de Proteção -->
+        <section class="checklist-box">
+            <h2>Checklist Rápido: O que fazer ao receber algo suspeito?</h2>
+            <ol>
+                <li><strong>Não clique no link:</strong> Mesmo que pareça urgente, feche a mensagem.</li>
+                <li><strong>Consulte o app oficial:</strong> Abra o aplicativo oficial do banco ou da loja diretamente no seu celular para verificar se existe alguma pendência real.</li>
+                <li><strong>Bloqueie e denuncie:</strong> Marque o remetente como spam para proteger outras pessoas.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de Segurança Digital &bull; Desenvolvido com HTML, CSS e JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
